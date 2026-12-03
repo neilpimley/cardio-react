@@ -77,6 +77,20 @@ export default class NavBar extends Component {
             <NavItem>
               <NavLink tag="span" className="nav-link">
                 <ScrollLink
+                  to="reviews"
+                  smooth
+                  duration={400}
+                  offset={-80}
+                  onClick={() => this.handleNavClick('Patient Reviews')}
+                >
+                  Patient Reviews
+                </ScrollLink>
+              </NavLink>
+            </NavItem>
+
+            <NavItem>
+              <NavLink tag="span" className="nav-link">
+                <ScrollLink
                   to="contact"
                   smooth
                   duration={400}
