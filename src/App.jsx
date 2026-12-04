@@ -5,6 +5,7 @@ import NavBar from './components/NavBar';
 import Profile from './components/Profile';
 import BookingWidget from './components/BookingWidget';
 import PatientInformation from './components/PatientInformation';
+import Reviews from './components/Reviews';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 
@@ -36,6 +37,9 @@ class App extends Component {
         </Element >
         <Element name="patient-information">
           <PatientInformation />
+        </Element >
+        <Element name="reviews">
+          <Reviews />
         </Element >
         <Element name="contact">
           <Contact />
